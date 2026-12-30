@@ -4,7 +4,7 @@ Bu depo İmsakiye uygulamasının yalnızca Android APK dağıtımı içindir. K
 
 ## İndir
 
-[En son APK
-](https://github.com/erdemerdugan95-netizen/-msakiye/releases/latest/download/imsakiye-1.0.0.apk)
+[İmsakiye 1.0.0 APK
+](https://github.com/erdemerdugan95-netizen/-msakiye/releases/download/v1.0.0/imsakiye-1.0.0.apk)
 
-Android 8.0 (API 26) ve üzeri gerekir.
+Android 8.0 (API 26) ve üzeri gerekir. Bu sürüm test ön sürümüdür; gerçek cihaz testleri henüz tamamlanmadı.
